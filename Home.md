@@ -15,6 +15,7 @@ If you would like to use dehydrated, the community has already created many hook
 - [CloudFlare (bash script)](https://github.com/socram8888/dehydrated-hook-cloudflare)
 - [ClouDNS](https://github.com/rafaelmartins/dehydrated-cloudns) - Bash hook script using curl and jq to manage DNS records at ClouDNS
 - [CloudDNS](https://github.com/vshosting/dehydrated-clouddns) (bash script) - Manage DNS records via [CloudDNS](https://github.com/vshosting/clouddns) without extra dependencies
+- [deSEC (bash script)](https://github.com/franzs/dehydrated_desec) - Bash script using curl and jq to create dns-01 challenges for [deSEC](https://desec.io/)
 - [DNSExit (bash script)](https://github.com/jpconver/dnsexit_dnshook) - Bash script using curl to create dns-01 challenge on https://www.dnsexit.com
 - [DNSMadeEasy (Python script)](https://github.com/alisade/letsencrypt-dnsmadeeasy-hook)
 - [dnspython-hook (python)](https://github.com/eferdman/dnspython-hook) - uses the [dnspython](http://www.dnspython.org) API
